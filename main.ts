@@ -38,7 +38,7 @@ function checkText(text: string): void {
     throw new Error('text must not start or end with whitespace');
   }
   if (text.includes('\t') || text.includes('  ')) {
-    throw new Error('text must not contain tabs or double spaces');
+    throw new Error('text must not contain tabs or double spaces (use single spaces only)');
   }
 }
 
